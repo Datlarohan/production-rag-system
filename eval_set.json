@@ -1,0 +1,7 @@
+[
+  {"question": "How many days of annual leave do employees receive?", "source": "leave_policy.md"},
+  {"question": "Can unused leave carry forward?", "source": "leave_policy.md"},
+  {"question": "How long is the probation period?", "source": "remote_work.md"},
+  {"question": "How many days can staff work remotely?", "source": "remote_work.md"},
+  {"question": "When is the salary review?", "source": "salary_bands.md", "role": "hr"}
+]
